@@ -132,4 +132,4 @@ Potential features planned for future iterations:
 ## Author
 
 Created by **[Amir hamja]**  
-- GitHub: [@amir-hamja313](https://github.com/your-username)
+- GitHub: [@amir-hamja313](https://github.com/amir-hamja313)
