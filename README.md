@@ -131,5 +131,5 @@ Potential features planned for future iterations:
 
 ## Author
 
-Created by **[Your Name]**  
-- GitHub: [@your-username](https://github.com/your-username)
+Created by **[Amir hamja]**  
+- GitHub: [@amir-hamja313](https://github.com/your-username)
